@@ -1,0 +1,6 @@
+torch
+numpy
+soundfile
+espeakng-loader
+kokoro
+pypdf

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+.python-version
+.env
+.env.*
+
+# Project outputs and local assets
+audios/
+files/
+logs/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
